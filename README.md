@@ -1,7 +1,7 @@
 ## 1. 專題名稱與一句話說明
 
 > 專題名稱：
-盆栽澆水提醒（Plant Watering Reminder）
+盆栽澆水提醒（Plant Watering Reminder
 
 > 一句話說明：
 使用ESP32去量測土壤濕度與溫濕度，接著透過MQTT傳到Node-RED與電腦端程式，當土壤太乾時亮紅燈、並且蜂鳴器響一聲提醒，最後自動開馬達澆水。
