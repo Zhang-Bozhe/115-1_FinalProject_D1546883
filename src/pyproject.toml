@@ -1,0 +1,8 @@
+[project]
+name = "plant-watering-reminder"
+version = "0.1.0"
+description = "盆栽澆水提醒：電腦端訂閱 ESP32 的 MQTT 資料，存成 CSV 並做統計"
+requires-python = ">=3.10"
+dependencies = [
+    "paho-mqtt>=2.1",
+]
