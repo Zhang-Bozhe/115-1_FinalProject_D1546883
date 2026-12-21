@@ -2,7 +2,7 @@
     {
         "id": "884917a67783d5e8",
         "type": "tab",
-        "label": "流程3",
+        "label": "盆栽監控",
         "disabled": false,
         "info": "",
         "env": []
@@ -20,16 +20,12 @@
         "rap": true,
         "rh": 0,
         "inputs": 0,
-        "x": 230,
-        "y": 340,
+        "x": 110,
+        "y": 260,
         "wires": [
             [
-                "66700d5b09358b2e",
-                "bc2cdf39511746aa",
-                "2939dbd2a800ccab",
-                "948bccfe4554380e",
-                "8d8423aa90fa8142",
-                "a8a3b487c4844165"
+                "e60f0fe57d540404",
+                "66700d5b09358b2e"
             ]
         ]
     },
@@ -45,8 +41,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 520,
-        "y": 100,
+        "x": 340,
+        "y": 120,
         "wires": []
     },
     {
@@ -97,7 +93,7 @@
         "to": "",
         "reg": false,
         "x": 550,
-        "y": 400,
+        "y": 420,
         "wires": [
             [
                 "b5af108bbadda922",
@@ -125,7 +121,7 @@
         "to": "",
         "reg": false,
         "x": 550,
-        "y": 500,
+        "y": 520,
         "wires": [
             [
                 "3476ab16318093e2",
@@ -158,7 +154,7 @@
         "diff": false,
         "className": "",
         "x": 760,
-        "y": 200,
+        "y": 180,
         "wires": []
     },
     {
@@ -256,7 +252,7 @@
         "useDifferentColor": false,
         "className": "",
         "x": 780,
-        "y": 240,
+        "y": 220,
         "wires": [
             []
         ]
@@ -410,7 +406,7 @@
         "finalize": "",
         "libs": [],
         "x": 510,
-        "y": 600,
+        "y": 620,
         "wires": [
             [
                 "9356f34caef6f8cb"
@@ -435,8 +431,28 @@
         "fontSize": 16,
         "color": "#000000",
         "x": 750,
-        "y": 600,
+        "y": 620,
         "wires": []
+    },
+    {
+        "id": "e60f0fe57d540404",
+        "type": "json",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 330,
+        "y": 420,
+        "wires": [
+            [
+                "bc2cdf39511746aa",
+                "8d8423aa90fa8142",
+                "2939dbd2a800ccab",
+                "948bccfe4554380e",
+                "a8a3b487c4844165"
+            ]
+        ]
     },
     {
         "id": "1b8bd25652b8fe62",
@@ -490,7 +506,7 @@
         "hidden": false
     },
     {
-        "id": "3747def9423dc96f",
+        "id": "09de4e82fa58bb01",
         "type": "global-config",
         "env": [],
         "modules": {
