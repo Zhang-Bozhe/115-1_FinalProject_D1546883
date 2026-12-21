@@ -1,0 +1,13 @@
+# 機密設定（帳號密碼），絕對不能上傳
+esp32/wifi_config.py
+src/mqtt_config.py
+
+# uv 建立的虛擬環境
+.venv/
+
+# Python 暫存檔
+__pycache__/
+*.pyc
+
+# 程式產生的資料檔
+*.csv
