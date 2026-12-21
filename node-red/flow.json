@@ -1,0 +1,500 @@
+[
+    {
+        "id": "884917a67783d5e8",
+        "type": "tab",
+        "label": "流程3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "b8c5683af568ab33",
+        "type": "mqtt in",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "topic": "D1546883/aita/esp32/plant",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "1b8bd25652b8fe62",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 230,
+        "y": 340,
+        "wires": [
+            [
+                "66700d5b09358b2e",
+                "bc2cdf39511746aa",
+                "2939dbd2a800ccab",
+                "948bccfe4554380e",
+                "8d8423aa90fa8142",
+                "a8a3b487c4844165"
+            ]
+        ]
+    },
+    {
+        "id": "66700d5b09358b2e",
+        "type": "debug",
+        "z": "884917a67783d5e8",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "bc2cdf39511746aa",
+        "type": "change",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.soil",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 200,
+        "wires": [
+            [
+                "c420c5273d183075",
+                "f7d6c5532efc24e9"
+            ]
+        ]
+    },
+    {
+        "id": "2939dbd2a800ccab",
+        "type": "change",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.temp",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 400,
+        "wires": [
+            [
+                "b5af108bbadda922",
+                "36f65b5f5337f2f4"
+            ]
+        ]
+    },
+    {
+        "id": "948bccfe4554380e",
+        "type": "change",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.hum",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 500,
+        "wires": [
+            [
+                "3476ab16318093e2",
+                "6a48452768a568b1"
+            ]
+        ]
+    },
+    {
+        "id": "c420c5273d183075",
+        "type": "ui_gauge",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "group": "98691e7673336dc7",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "土壤濕度",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#ca3838",
+            "#e6e600",
+            "#00b500"
+        ],
+        "seg1": "30",
+        "seg2": "50",
+        "diff": false,
+        "className": "",
+        "x": 760,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "b5af108bbadda922",
+        "type": "ui_gauge",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "group": "98691e7673336dc7",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "溫度",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 750,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "3476ab16318093e2",
+        "type": "ui_gauge",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "group": "98691e7673336dc7",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "濕度",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 750,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "f7d6c5532efc24e9",
+        "type": "ui_chart",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "group": "98691e7673336dc7",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "label": "土壤濕度變化",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 780,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "36f65b5f5337f2f4",
+        "type": "ui_chart",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "group": "98691e7673336dc7",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "label": "溫度變化",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 760,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6a48452768a568b1",
+        "type": "ui_chart",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "group": "98691e7673336dc7",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "label": "濕度變化",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 760,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8d8423aa90fa8142",
+        "type": "change",
+        "z": "884917a67783d5e8",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.state",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 300,
+        "wires": [
+            [
+                "d0ea6f1fac81777b"
+            ]
+        ]
+    },
+    {
+        "id": "d0ea6f1fac81777b",
+        "type": "ui_text",
+        "z": "884917a67783d5e8",
+        "group": "98691e7673336dc7",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "目前狀態",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 760,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "a8a3b487c4844165",
+        "type": "function",
+        "z": "884917a67783d5e8",
+        "name": "文字",
+        "func": "if (msg.payload.pump == 1) {\n    msg.payload = \"💧 澆水中\";\n} else {\n    msg.payload = \"停止澆水\";\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 600,
+        "wires": [
+            [
+                "9356f34caef6f8cb"
+            ]
+        ]
+    },
+    {
+        "id": "9356f34caef6f8cb",
+        "type": "ui_text",
+        "z": "884917a67783d5e8",
+        "group": "98691e7673336dc7",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "馬達",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 750,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "1b8bd25652b8fe62",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.clearsky.idv.tw",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "98691e7673336dc7",
+        "type": "ui_group",
+        "name": "感應數值",
+        "tab": "f05332e2b1816853",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f05332e2b1816853",
+        "type": "ui_tab",
+        "name": "盆栽監控",
+        "icon": "dashboard",
+        "order": 6,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "3747def9423dc96f",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
