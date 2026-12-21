@@ -1,0 +1,1 @@
+待補：exploded_view.png（裝置爆炸圖）、architecture.png（系統與網路架構圖）
