@@ -20,7 +20,7 @@
         "rap": true,
         "rh": 0,
         "inputs": 0,
-        "x": 110,
+        "x": 250,
         "y": 260,
         "wires": [
             [
@@ -41,7 +41,7 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 340,
+        "x": 480,
         "y": 120,
         "wires": []
     },
@@ -64,7 +64,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 550,
+        "x": 690,
         "y": 200,
         "wires": [
             [
@@ -92,7 +92,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 550,
+        "x": 690,
         "y": 420,
         "wires": [
             [
@@ -120,7 +120,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 550,
+        "x": 690,
         "y": 520,
         "wires": [
             [
@@ -153,7 +153,7 @@
         "seg2": "50",
         "diff": false,
         "className": "",
-        "x": 760,
+        "x": 900,
         "y": 180,
         "wires": []
     },
@@ -181,7 +181,7 @@
         "seg2": "",
         "diff": false,
         "className": "",
-        "x": 750,
+        "x": 890,
         "y": 400,
         "wires": []
     },
@@ -209,7 +209,7 @@
         "seg2": "",
         "diff": false,
         "className": "",
-        "x": 750,
+        "x": 890,
         "y": 500,
         "wires": []
     },
@@ -251,7 +251,7 @@
         "outputs": 1,
         "useDifferentColor": false,
         "className": "",
-        "x": 780,
+        "x": 920,
         "y": 220,
         "wires": [
             []
@@ -295,7 +295,7 @@
         "outputs": 1,
         "useDifferentColor": false,
         "className": "",
-        "x": 760,
+        "x": 900,
         "y": 440,
         "wires": [
             []
@@ -339,7 +339,7 @@
         "outputs": 1,
         "useDifferentColor": false,
         "className": "",
-        "x": 760,
+        "x": 900,
         "y": 540,
         "wires": [
             []
@@ -364,7 +364,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 550,
+        "x": 690,
         "y": 300,
         "wires": [
             [
@@ -389,7 +389,7 @@
         "font": "",
         "fontSize": 16,
         "color": "#000000",
-        "x": 760,
+        "x": 900,
         "y": 300,
         "wires": []
     },
@@ -405,7 +405,7 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 510,
+        "x": 650,
         "y": 620,
         "wires": [
             [
@@ -430,7 +430,7 @@
         "font": "",
         "fontSize": 16,
         "color": "#000000",
-        "x": 750,
+        "x": 890,
         "y": 620,
         "wires": []
     },
@@ -440,9 +440,9 @@
         "z": "884917a67783d5e8",
         "name": "",
         "property": "payload",
-        "action": "",
+        "action": "obj",
         "pretty": false,
-        "x": 330,
+        "x": 470,
         "y": 420,
         "wires": [
             [
@@ -506,7 +506,7 @@
         "hidden": false
     },
     {
-        "id": "09de4e82fa58bb01",
+        "id": "a4e6554b5a0c51cc",
         "type": "global-config",
         "env": [],
         "modules": {
