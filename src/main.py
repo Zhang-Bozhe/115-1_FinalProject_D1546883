@@ -1,4 +1,4 @@
-"""盆栽澆水提醒 電腦端主程式"""
+"""main.py：盆栽澆水提醒 電腦端主程式"""
 
 import json
 import time

@@ -1,4 +1,4 @@
-"""storage.py：把感測資料存進 CSV 檔。"""
+"""storage.py：把感測資料存進 CSV 檔"""
 
 import csv
 import os
