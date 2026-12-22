@@ -21,8 +21,8 @@ g = Pin(22, Pin.OUT)
 b = Pin(21, Pin.OUT)
 BUZZER_PIN = 25
 Pin(BUZZER_PIN, Pin.OUT).value(1)   # 低電平觸發，先靜音
-relay = Pin(18, Pin.OUT)            # ★新增：繼電器（高電位觸發，1=開）
-relay.value(0)                      # ★新增：開機先關閉馬達
+relay = Pin(18, Pin.OUT)            # 繼電器（高電位觸發，1=開）
+relay.value(0)                      # 開機先關閉馬達
 
 # ---Calibration--- #
 DRY_RAW = 0
@@ -98,13 +98,13 @@ def main():
             beep()
         last_state = state
 
-        # 3. Pump  ★新增：太乾就開馬達，否則關閉
+        # 3. Pump  太乾就開馬達，否則關閉
         if state == "DRY":
             relay.value(1)
         else:
             relay.value(0)
 
-        # 4. Publish  ★新增 "pump" 欄位
+        # 4. Publish
         payload = json.dumps({"soil": soil_pct, "temp": t,
                               "hum": h, "state": state,
                               "pump": relay.value()})
