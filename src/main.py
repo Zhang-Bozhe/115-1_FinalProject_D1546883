@@ -1,8 +1,4 @@
-"""main.py：盆栽澆水提醒 電腦端主程式。
-
-訂閱 ESP32 的 MQTT 資料 → 顯示 → 存 CSV → 收完後算統計並發布結果。
-執行方式：在 src 資料夾執行 uv run main.py
-"""
+"""盆栽澆水提醒 電腦端主程式"""
 
 import json
 import time
